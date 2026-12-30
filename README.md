@@ -219,7 +219,7 @@ The example uses a held-out test record and is not a substitute for aggregate te
 ```text
 Used-Car-Price-Prediction-Stacking/
 ├── Used_Car_Price_Prediction_Stacking_Regressor.ipynb
-├── cardekho_imputated(2).csv
+├── cardekho_imputated.csv
 └── README.md
 ```
 
